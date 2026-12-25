@@ -1,5 +1,5 @@
 # Restaurant & Catering Reservation System
-
+[![CI](https://github.com/ring9834/TableReservation/actions/workflows/ci.yml/badge.svg)](https://github.com/ring9834/TableReservation/actions/workflows/ci.yml)
 A reservation, waitlist and floor-plan system for restaurants, designed to connect to a partner's point-of-sale (POS) system. Guests book online (with an optional deposit); hosts run the floor on a tablet; seated tables, deposits and bills flow to and from the POS.
 
 > **This is the demo version, and it is complete.** It was presented to the partner on 19 November 2026. Development towards the pilot continues in a private repository, so this one is no longer updated.
